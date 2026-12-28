@@ -100,3 +100,6 @@ function saveFavourite() {
         alert("Already in favourites!");
     }
 }
+// Display a quote automatically when the website opens
+generateQuote();
+
