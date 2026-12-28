@@ -76,3 +76,32 @@ h1 {
     color: #312e81;
     transform: translateY(-3px);
 }
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+    .main-container {
+        width: 95%;
+        padding: 35px 18px;
+    }
+
+    h1 {
+        font-size: 42px;
+        letter-spacing: 4px;
+    }
+
+    .main-container p {
+        font-size: 14px;
+    }
+
+    .quote-card {
+        padding: 22px 15px;
+    }
+
+    #quote-text {
+        font-size: 21px;
+    }
+
+    .button-group button,
+    .category-buttons button {
+        width: 100%;
+    }
+}
