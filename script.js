@@ -34,6 +34,31 @@ const quotes = [
 let currentQuote = null;
 
 function generateQuote() {
+    // Fetch an inspirational quote from REST API
+async function fetchOnlineQuote() {
+    try {
+        const response = await fetch("https://dummyjson.com/quotes/random");
+        const data = await response.json();
+
+        currentQuote = {
+            text: data.quote,
+            author: data.author,
+            category: "Online Inspiration"
+        };
+
+        document.getElementById("quote-text").textContent =
+            `"${data.quote}"`;
+
+        document.getElementById("quote-author").textContent =
+            `— ${data.author}`;
+
+        document.getElementById("quote-category").textContent =
+            "Online Inspiration";
+
+    } catch (error) {
+        console.log("Unable to fetch online quote.");
+    }
+}
     const randomIndex = Math.floor(Math.random() * quotes.length);
     currentQuote = quotes[randomIndex];
 
